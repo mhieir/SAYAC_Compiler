@@ -1,6 +1,6 @@
 # SAYAC Compiler
 
-**Authors:** Rayhaneh Einolahi, Bahareh Einolahi, Mahdis Mirzaei, Hasti Abolhasani  
+**Authors:** Mahdis Mirzaei, Rayhaneh Einolahi, Bahareh Einolahi, Hasti Abolhasani  
 **Supervisor:** Professor Navabi
 
 ---
